@@ -1,0 +1,114 @@
+/* MAIN AREA */
+
+.main{
+margin-left:260px;
+width:100%;
+}
+
+/* NAVBAR */
+
+.navbar{
+height:60px;
+background:#050d66;
+display:flex;
+align-items:start;
+justify-content:space-between;
+padding:10 25px;
+border-bottom:1px solid #1e293b;
+}
+
+.menu-btn{
+background:none;
+border:none;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+.nav-right{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.icon{
+font-size:18px;
+cursor:pointer;
+}
+
+body{
+font-family:Arial;
+margin:0;
+background:#f4f6f9;
+}
+
+/* LOGIN */
+
+.login-box{
+width:350px;
+background:white;
+padding:40px;
+margin:120px auto;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+width:100%;
+padding:10px;
+background:#2ea3c4;
+color:white;
+border:none;
+border-radius:5px;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:220px;
+height:100vh;
+background:#2ea3c4;
+position:fixed;
+color:white;
+padding:20px;
+}
+
+.sidebar ul{
+list-style:none;
+padding:0;
+}
+
+.sidebar ul li{
+margin:20px 0;
+}
+
+.sidebar ul li a{
+color:white;
+text-decoration:none;
+}
+
+/* MAIN */
+
+.main{
+margin-left:240px;
+padding:30px;
+}
+
+table{
+background:white;
+border-collapse:collapse;
+width:100%;
+}
+
+th,td{
+padding:10px;
+border-bottom:1px solid #ddd;
+}
